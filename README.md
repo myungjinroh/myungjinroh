@@ -5,7 +5,7 @@
   🎓 An undergraduate student at Kookmin University, South Korea.  
   ✏️ Majoring in AI, Big Data & Management.  
   🔍 Fascinated by **Data Analysis** for real-world problem solving,  
-    with ongoing interests in **AI**, **Machine Learning**, and **Computer Vision**.  
+    with ongoing interests in **Machine Learning**, **AI**, and **Data Visualization**.  
   
   📫**contact**: mjin1856@gmail.com
 
